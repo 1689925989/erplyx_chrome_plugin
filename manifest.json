@@ -10,16 +10,20 @@
   },
 
   "permissions": ["activeTab", "scripting"],
-  "host_permissions": ["*://*.taobao.com/*"],
+  "host_permissions": [
+    "*://*.taobao.com/*",
+    "*://*.jd.com/",
+    "*://*.1688.com/*"
+  ],
   "content_scripts": [
     {
-      "matches": ["*://*.taobao.com/*"],
+      "matches": ["*://*.taobao.com/*", "*://*.jd.com/", "*://*.1688.com/*"],
       "js": ["content.js"],
       "css": ["content.css"],
       "run_at": "document_end"
     }
   ],
-  
+
   "action": {
     "default_icon": {
       "16": "icons/icon-16.png",
