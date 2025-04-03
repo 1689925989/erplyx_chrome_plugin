@@ -26,6 +26,7 @@ style.textContent = `
 `;
 document.head.appendChild(style);
 
+
 /********************
  * 2. 全局变量声明
  ********************/
