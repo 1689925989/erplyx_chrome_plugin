@@ -1,4 +1,4 @@
-black-bee-plugin/
+erplyx_chrome_plugin/
 ├── manifest.json
 ├── background.js
 ├── content.js

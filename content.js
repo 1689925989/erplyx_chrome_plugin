@@ -3,7 +3,7 @@
  ********************/
 const style = document.createElement('style');
 style.textContent = `
-.black-bee-capture-btn {
+.erplyx-capture-btn {
     position: absolute;
     background: #4285f4;
     color: white;
@@ -18,7 +18,7 @@ style.textContent = `
     box-shadow: 0 2px 5px rgba(0,0,0,0.2);
     transition: opacity 0.2s, transform 0.2s;
 }
-.black-bee-highlight {
+.erplyx-highlight {
     outline: 2px solid #4285f4 !important;
     position: relative;
     transition: outline 0.2s;
@@ -31,7 +31,7 @@ document.head.appendChild(style);
  * 2. 全局变量声明
  ********************/
 const captureBtn = document.createElement('div');
-captureBtn.className = 'black-bee-capture-btn';
+captureBtn.className = 'erplyx-capture-btn';
 captureBtn.textContent = '采集';
 document.body.appendChild(captureBtn);
 
@@ -57,7 +57,7 @@ function getElementLink(element) {
 // 重置高亮状态
 function resetHighlight() {
     if (currentHoveredElement) {
-        currentHoveredElement.classList.remove('black-bee-highlight');
+        currentHoveredElement.classList.remove('erplyx-highlight');
     }
     currentHoveredElement = null;
     captureBtn.style.display = 'none';
@@ -91,7 +91,7 @@ function handleMouseMove(e) {
     if (container !== currentHoveredElement) {
         resetHighlight();
         currentHoveredElement = container;
-        container.classList.add('black-bee-highlight');
+        container.classList.add('erplyx-highlight');
         updateCaptureButton(container);
     }
 }
@@ -112,7 +112,7 @@ captureBtn.addEventListener('mouseleave', () => {
         parseFloat(captureBtn.style.top) + 10
     );
     if (hovered && currentHoveredElement && currentHoveredElement.contains(hovered)) {
-        currentHoveredElement.classList.add('black-bee-highlight');
+        currentHoveredElement.classList.add('erplyx-highlight');
         captureBtn.style.display = 'block';
     } else {
         resetHighlight();
